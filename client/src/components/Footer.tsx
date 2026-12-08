@@ -98,19 +98,11 @@ const Footer: React.FC = () => {
               href="/"
               className="flex items-center space-x-2 sm:space-x-3 gap-3"
             >
-              {brandSettings?.logo2 ? (
-                <img
-                  src={brandSettings.logo2}
-                  alt="Logo"
-                  className="h-14 object-contain"
-                />
-              ) : (
-                <img
-                  src="https://res.cloudinary.com/dktrslkke/image/upload/v1796719599/wazlly_no_bg_light_xoneez.png"
-                  alt="Wazlly Logo"
-                  className="h-14 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
-                />
-              )}
+              <img
+                src="https://res.cloudinary.com/dktrslkke/image/upload/v1796719599/wazlly_no_bg_light_xoneez.png"
+                alt="Wazlly Logo"
+                className="h-14 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
+              />
 
               <div className="h-12 w-px bg-white/60" />
 
