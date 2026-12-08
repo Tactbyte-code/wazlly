@@ -1,20 +1,3 @@
-/**
- * ============================================================
- * © 2025 Diploy — a brand of Bisht Technologies Private Limited
- * Original Author: BTPL Engineering Team
- * Website: https://diploy.in
- * Contact: cs@diploy.in
- *
- * Distributed under the Envato / CodeCanyon License Agreement.
- * Licensed to the purchaser for use as defined by the
- * Envato Market (CodeCanyon) Regular or Extended License.
- *
- * You are NOT permitted to redistribute, resell, sublicense,
- * or share this source code, in whole or in part.
- * Respect the author's rights and Envato licensing terms.
- * ============================================================
- */
-
 import React from "react";
 import { Link } from "wouter";
 import {
@@ -38,6 +21,8 @@ const Footer: React.FC = () => {
     queryFn: () => fetch("/api/brand-settings").then((res) => res.json()),
     staleTime: 5 * 60 * 1000,
   });
+
+  console.log("brandSettings: ", brandSettings);
 
   const productLinks = t(
     "Landing.footerSec.links.product",
@@ -113,20 +98,11 @@ const Footer: React.FC = () => {
               href="/"
               className="flex items-center space-x-2 sm:space-x-3 gap-3"
             >
-              {brandSettings?.logo2 ? (
-                <img
-                  src={brandSettings.logo2}
-                  alt="Logo"
-                  className="h-14 object-contain"
-                  style={{ filter: "brightness(0) invert(1)" }}
-                />
-              ) : (
-                <img
-                  src="https://wazlly.s3.ap-south-2.amazonaws.com/public/uploads/26acae76-1f16-4744-a70a-389d7d615eeb/full-logo-light.png"
-                  alt={t("Landing.header.logoAlt")}
-                  className="h-14 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
-                />
-              )}
+              <img
+                src="https://res.cloudinary.com/dktrslkke/image/upload/v1796719599/wazlly_no_bg_light_xoneez.png"
+                alt="Wazlly Logo"
+                className="h-14 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
+              />
 
               <div className="h-12 w-px bg-white/60" />
 
