@@ -665,27 +665,11 @@ export default function Sidebar() {
               href="/"
               className="flex items-center flex-col space-x-2 sm:space-x-3"
             >
-              {/* <img
-                src="https://wazlly.s3.ap-south-2.amazonaws.com/public/uploads/26acae76-1f16-4744-a70a-389d7d615eeb/full-logo-bg.png"
-                alt="wazlly-logo"
-                className="h-16 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
-              /> */}
-              {brandSettings?.logo ? (
-                <img
-                  src={brandSettings?.logo}
-                  alt="Logo"
-                  className="h-16 w-50 object-contain"
-                />
-              ) : (
-                <img
-                  src="https://wazlly.s3.ap-south-2.amazonaws.com/public/uploads/26acae76-1f16-4744-a70a-389d7d615eeb/full-logo-bg.png"
-                  alt="wazlly-logo"
-                  className="h-16 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
-                />
-              )}
-              {/* <span className=" text-[10px] sm:text-xs pl-8">
-                {brandSettings?.tagline}
-              </span> */}
+              <img
+                src="https://res.cloudinary.com/dktrslkke/image/upload/v1796718797/wazlly-logo-1_t7kc5k.png"
+                alt="Wazlly Logo"
+                className="h-14 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
+              />
             </Link>
 
             <button

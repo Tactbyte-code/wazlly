@@ -170,21 +170,10 @@ const Signup: React.FC = () => {
           <div className="text-center">
             <div className="flex justify-center mb-4">
               <img
-                src="https://wazlly.s3.ap-south-2.amazonaws.com/public/uploads/26acae76-1f16-4744-a70a-389d7d615eeb/full-logo-bg.png"
+                src="https://res.cloudinary.com/dktrslkke/image/upload/v1796718797/wazlly-logo-1_t7kc5k.png"
                 alt="wazlly-logo"
                 className="h-20 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
               />
-              {/* {brandSettings?.logo ? (
-                <img
-                  src={brandSettings?.logo}
-                  alt="Logo"
-                  className="h-16 object-contain"
-                />
-              ) : (
-                <div className="bg-green-800 text-primary-foreground rounded-full p-3">
-                  <MessageSquare className="h-8 w-8" />
-                </div>
-              )} */}
             </div>
             <h1 className="text-3xl font-bold text-gray-900">
               Create your account

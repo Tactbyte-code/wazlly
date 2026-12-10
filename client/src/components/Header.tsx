@@ -236,26 +236,11 @@ const Header = () => {
             }`}
           >
             <Link href="/" className="flex items-center space-x-2.5 group">
-              {/* <img
-                src="https://wazlly.s3.ap-south-2.amazonaws.com/public/uploads/26acae76-1f16-4744-a70a-389d7d615eeb/1784295536437-LOGO-TEXT.png"
+              <img
+                src="https://res.cloudinary.com/dktrslkke/image/upload/v1796718797/wazlly-logo-1_t7kc5k.png"
                 alt={t("Landing.header.logoAlt")}
                 className="h-14 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
-              /> */}
-
-              {/* change after api integration */}
-              {brandSettings?.logo ? (
-                <img
-                  src={brandSettings?.logo}
-                  alt={t("Landing.header.logoAlt")}
-                  className="h-16 object-contain transition-transform duration-300 group-hover:scale-105"
-                />
-              ) : (
-                <img
-                  src="https://wazlly.s3.ap-south-2.amazonaws.com/public/uploads/26acae76-1f16-4744-a70a-389d7d615eeb/1784295536437-LOGO-TEXT.png"
-                  alt={t("Landing.header.logoAlt")}
-                  className="h-14 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
-                />
-              )}
+              />
             </Link>
 
             <nav className="hidden lg:flex items-center gap-1">
