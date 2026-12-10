@@ -107,7 +107,7 @@ const Footer: React.FC = () => {
               <div className="h-12 w-px bg-white/60" />
 
               <img
-                src="https://wazlly.s3.ap-south-2.amazonaws.com/public/uploads/26acae76-1f16-4744-a70a-389d7d615eeb/meta.png"
+                src="https://res.cloudinary.com/dktrslkke/image/upload/v1796887663/meta-2_sesl4b.png"
                 alt="meta-verified-partner"
                 className="h-14 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
               />

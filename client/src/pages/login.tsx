@@ -170,26 +170,10 @@ export default function LoginPage() {
         <div className="relative z-10 flex flex-col justify-center px-12 xl:px-16 text-white w-full">
           <div className="mb-5">
             <img
-              src="https://wazlly.s3.ap-south-2.amazonaws.com/public/uploads/26acae76-1f16-4744-a70a-389d7d615eeb/full-logo-light.png"
+              src="https://res.cloudinary.com/dktrslkke/image/upload/v1796719599/wazlly_no_bg_light_xoneez.png"
               alt="wazlly-logo"
               className="h-20 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
             />
-            {/* {brandSettings?.logo ? (
-              <img
-                src={brandSettings?.logo}
-                alt="Logo"
-                className="h-12 object-contain brightness-0 invert"
-              />
-            ) : (
-              <div className="flex items-center gap-3">
-                
-                <img
-                  src="https://wazlly.s3.ap-south-2.amazonaws.com/public/uploads/26acae76-1f16-4744-a70a-389d7d615eeb/full-logo-light.png"
-                  alt="wazlly-logo"
-                  className="h-20 w-50 object-contain transition-transform duration-300 group-hover:scale-105"
-                />
-              </div>
-            )} */}
           </div>
 
           <h2 className="text-2xl xl:text-3xl font-bold leading-tight mb-4">
